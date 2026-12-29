@@ -27,10 +27,7 @@ My long-term goal is to **understand and leverage the structure of latent repres
 
 For my background, I obtained my MS in Machine Learning from [MBZUAI](https://mbzuai.ac.ae/), and my thesis studied continual learning from constrained optimization perspective, using LoRA-style updates lie on approximate null spaces estimated from small singular values to reduce forgetting, supervised by [Prof. Samuel Horváth](https://sites.google.com/view/samuelhorvath) and [Prof. Praneeth Vepakomma](https://sites.mit.edu/praneeth/). Before that, I had experience (included two years in industry) working on NLP, computer vision, and large-scale data science. I also maintain a strong passion for mathematics.
 
-Please take a look at my [**CV**](/pdf-viewer.html?file=cv.pdf) for more information. 
-<font color="blue">
-I am actively looking for PhD position in 2027 Fall.
-</font>
+Please take a look at my [**CV**](/pdf-viewer.html?file=cv.pdf) for more information. <span style="color: blue">I am actively looking for a PhD position in Fall 2027.</span>
 
 **For contact:** My personal email is **phamanhcuongvna2511** at **gmail.com**, and my MBZUAI email is **cuong.pham** at **mbzuai.ac.ae**.
 
