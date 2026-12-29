@@ -23,9 +23,9 @@ My research interests focus on **efficient and trustworthy deep learning**, part
 - (i) training and fine-tuning models efficiently
 - (ii) assessing the reliability of model after adaptation for different downstream tasks. 
 
-My long-term goal is to learn latent representations that can be generalized across different applications.
+My long-term goal is to **understand and leverage the structure of latent representations to enable efficient, reliable, and generalizable learning across tasks**.
 
-For my background, I obtained my MS in Machine Learning from [MBZUAI](https://mbzuai.ac.ae/). My thesis studied continual learning from constrained optimization perspective, using LoRA-style updates lie on approximate null spaces estimated from small singular values to reduce forgetting, supervised by [Prof. Samuel Horváth](https://sites.google.com/view/samuelhorvath) and [Prof. Praneeth Vepakomma](https://sites.mit.edu/praneeth/). Before that, I had experience (included two years in industry) working on NLP, computer vision, and large-scale data science. I also maintain a strong passion for mathematics.
+For my background, I obtained my MS in Machine Learning from [MBZUAI](https://mbzuai.ac.ae/), and my thesis studied continual learning from constrained optimization perspective, using LoRA-style updates lie on approximate null spaces estimated from small singular values to reduce forgetting, supervised by [Prof. Samuel Horváth](https://sites.google.com/view/samuelhorvath) and [Prof. Praneeth Vepakomma](https://sites.mit.edu/praneeth/). Before that, I had experience (included two years in industry) working on NLP, computer vision, and large-scale data science. I also maintain a strong passion for mathematics.
 
 Please take a look at my [**CV**](/pdf-viewer.html?file=cv.pdf) for more information. 
 <font color="blue">
@@ -42,10 +42,9 @@ I am actively looking for PhD position in 2027 Fall.
 # 🔥 News
 - *06.2026*: &nbsp; I rejoined MBZUAI as a Machine Learning Research Engineer hosted by [Prof. Praneeth Vepakomma](https://sites.mit.edu/praneeth), working on Trustworthy AI.
 - *05.2026*: &nbsp; I obtained my degree (Master of Science in Machine Learning) at MBZUAI.
-- *04.2026*: &nbsp; I successfully defended my MS Thesis (Pass with minor revisions) at MBZUAI. Many thanks to my supervisors: [Prof. Samuel Horváth](https://sites.google.com/view/samuelhorvath), [Prof. Praneeth Vepakomma](https://sites.mit.edu/praneeth), and internal committee [Prof. Raul Astudillo](https://raulastudillo.netlify.app/).
+- *04.2026*: &nbsp; I successfully defended my MS Thesis at MBZUAI. Many thanks to my supervisors: [Prof. Samuel Horváth](https://sites.google.com/view/samuelhorvath), [Prof. Praneeth Vepakomma](https://sites.mit.edu/praneeth), and internal committee [Prof. Raul Astudillo](https://raulastudillo.netlify.app/).
 - *03.2026*: &nbsp; I attended [CPAL 2026](https://cpal.cc/) in Tübingen, Germany to present the poster and gave an oral presentation for my paper [*Learning in the Null Space: Small Singular Values for Continual Learning*](https://openreview.net/forum?id=ZFNMp3Zuo7#discussion). 
 - *08.2024*: &nbsp; I joined MBZUAI as a Master's student in Machine Learning (with full scholarship), and my supervisor for my MS is Prof. Samuel Horváth. 
-<!-- - *01.2024*: &nbsp; Upload my first-author short paper about Image Captioning for Vietnamese context based on my bachelor's thesis to Arxiv (<a href="https://arxiv.org/abs/2401.08100">link</a>). -->
 - *06.2023*: &nbsp; I graduated with High Distinction Bachelor's degree in Information Technology (Honors Program) from VNU University of Engineering and Technology. 
 <!-- 🎉🎉 -->
 
@@ -99,6 +98,15 @@ Quynh-Trang Pham Thi, **Anh-Cuong Pham**, Ngoc-Huyen Ngo and Duc-Trong Le <br>
 - *06.2024*, Fully-funded Master's scholarship at MBZUAI. 
 - *2021-2023*, Third Prizes (#5 Linear Algebra 2021, #6 Linear Algebra 2022, #5 Linear Algebra 2023) in VNU-UET Mathematics Olympiad. I was also #7 Calculus in the 2022 competition, but there were only prizes for top 6.
 - *01.2019*, Participation in the national Vietnam Mathematical Olympiad 2019 (1 of 10 students representing Nghe An province, and was ranked ~#250/600 national). 
+
+
+# 📖 Attended Conferences, Schools, Workshops
+- *01.2027*: (Will attend) Statistical Foundations of AI (MBZUAI workshop), in Abu Dhabi (UAE) [[program link]](https://sfai-2027.vercel.app/index.html)
+- *03.2026*: Third Conference in Parsimony and Learning (CPAL), in Tubingen (Germany) [[program link]](https://cpal.cc/2026/)
+- *02.2026*: MBZUAI Machine Learning Winter School on Representation Learning & Generative AI, in Abu Dhabi (UAE) [[program link]](https://mlws.mbzuai.ac.ae/)
+- *11.2025*: International Conference on Computational Optimization (ICOMP), in Abu Dhabi (UAE) [[program link]](https://icomp.cc/past-events/2025)
+- *10.2025*: AI Autumn School of Computational Optimization (ASCOMP), in Abu Dhabi (UAE) [[program link]](https://ascomp.org/)
+
 
 
 <!-- # 💬 Invited Talks
